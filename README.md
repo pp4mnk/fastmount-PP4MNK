@@ -185,13 +185,29 @@ Community testing is particularly appreciated.
 
 ## License and credits
 
-PP4MNK FastMount is distributed under the GNU General Public License v3.0.
+## Copyright, authorship and commercial use
 
-Developed and maintained by **PP4MNK**.
+**Original author and developer: PP4MNK.**
 
-Users are welcome to use, study, modify and redistribute the software in accordance with the terms of the GPL-3.0 license.
+Please respect and preserve the original authorship, copyright notices and recognition of PP4MNK in any modification, adaptation, derivative work or redistribution of this software.
 
-Please preserve the original copyright notices and appropriate author attribution when redistributing or modifying the project.
+Individuals, companies or organisations interested in commercial applications, commercial integration or specific adaptations are encouraged to contact PP4MNK directly to discuss possible collaboration and arrangements.
+
+This request does not restrict the rights granted by the applicable software licence.
+
+---
+
+## Copyright, autoría y uso comercial
+
+**Autor original y desarrollador: PP4MNK.**
+
+Se solicita respetar y conservar la autoría original, los avisos de copyright y el reconocimiento de PP4MNK en cualquier modificación, adaptación, trabajo derivado o redistribución de este programa.
+
+Se invita a particulares, empresas u organizaciones interesados en aplicaciones comerciales, integraciones comerciales o adaptaciones específicas a ponerse directamente en contacto con PP4MNK para estudiar posibles acuerdos y colaboraciones.
+
+Esta solicitud no limita los derechos concedidos por la licencia de software aplicable.
+
+
 
 ---
 
@@ -377,6 +393,27 @@ Desarrollado y mantenido por **PP4MNK**.
 Los usuarios pueden utilizar, estudiar, modificar y redistribuir el programa de acuerdo con las condiciones establecidas en la licencia GPL-3.0.
 
 Se solicita conservar los avisos originales de copyright y el correspondiente reconocimiento de autoría en las modificaciones y redistribuciones del proyecto.
+## Copyright, authorship and commercial use
+
+**Original author and developer: PP4MNK.**
+
+Please respect and preserve the original authorship, copyright notices and recognition of PP4MNK in any modification, adaptation, derivative work or redistribution of this software.
+
+Individuals, companies or organisations interested in commercial applications, commercial integration or specific adaptations are encouraged to contact PP4MNK directly to discuss possible collaboration and arrangements.
+
+This request does not restrict the rights granted by the applicable software licence.
+
+---
+
+## Copyright, autoría y uso comercial
+
+**Autor original y desarrollador: PP4MNK.**
+
+Se solicita respetar y conservar la autoría original, los avisos de copyright y el reconocimiento de PP4MNK en cualquier modificación, adaptación, trabajo derivado o redistribución de este programa.
+
+Se invita a particulares, empresas u organizaciones interesados en aplicaciones comerciales, integraciones comerciales o adaptaciones específicas a ponerse directamente en contacto con PP4MNK para estudiar posibles acuerdos y colaboraciones.
+
+Esta solicitud no limita los derechos concedidos por la licencia de software aplicable.
 
 ---
 
