@@ -4,10 +4,7 @@
 
 **Developed by PP4MNK**
 
-![Version](https://img.shields.io/badge/version-1.1-blue)
-![Platform](https://img.shields.io/badge/platform-Linux-orange)
-![License](https://img.shields.io/badge/license-GPL--3.0-green)
-![Architecture](https://img.shields.io/badge/architecture-amd64-lightgrey)
+
 
 [English](#english) | [Español](#español)
 
