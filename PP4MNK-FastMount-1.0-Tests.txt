@@ -1,0 +1,130 @@
+PP4MNK FastMount 1.0 — Verification / Verificación
+Environment: Debian GNU/Linux 13 (trixie), x86-64; no graphical display or real block-device sysfs accessible.
+Build: gcc with runtime ABI declarations, dynamic linkage; official header build not exercised.
+gcc (Debian 14.2.0-19) 14.2.0
+
+PP4MNK FastMount 1.0
+./pp4mnk-fastmount --self-test
+PASS parse_mount_line(line,&m[0])
+PASS m[0].maj==8&&m[0].min==17&&!strcmp(m[0].path,"/mnt/sdb1")
+PASS parse_mount_line(escaped,&m[1])&&!strcmp(m[1].path,"/mnt/my disk")
+PASS safe_target(&d,m,1,1,1,0)
+PASS !safe_target(&d,m,1,1,1,1)
+PASS !safe_target(&d,m,1,1,0,0)
+PASS !safe_target(&d,m,1,0,1,0)
+PASS !safe_target(&d,m,2,1,1,0)
+PASS !safe_target(&d,m,2,1,1,0)
+PASS !safe_target(&d,m,1,1,1,0)
+PASS token("PUPSAVE='sda1,ext4,/save.4fs'","sda1")
+PASS !token("PDEV1='sda10'","sda1")
+PASS pup_valid("PUPMODE=13\nPDEV1='sda1'\n")
+PASS !pup_valid("PUPMODE=13")
+PASS name_ok("nvme0n1p2")
+PASS !name_ok("../bad")
+PASS prefixpath("/mnt/sda1/x","/mnt/sda1")
+PASS !prefixpath("/mnt/sda10","/mnt/sda1")
+PASS (0 failures)
+
+Desktop entry validation:
+PASS
+
+Dynamic dependencies:
+	linux-vdso.so.1 (0x00007f3179f76000)
+	libgtk-3.so.0 => /lib/x86_64-linux-gnu/libgtk-3.so.0 (0x00007f3177ddf000)
+	libgio-2.0.so.0 => /lib/x86_64-linux-gnu/libgio-2.0.so.0 (0x00007f3177be7000)
+	libgobject-2.0.so.0 => /lib/x86_64-linux-gnu/libgobject-2.0.so.0 (0x00007f3177b84000)
+	libglib-2.0.so.0 => /lib/x86_64-linux-gnu/libglib-2.0.so.0 (0x00007f3177a2b000)
+	libudev.so.1 => /lib/x86_64-linux-gnu/libudev.so.1 (0x00007f31779e6000)
+	libc.so.6 => /lib/x86_64-linux-gnu/libc.so.6 (0x00007f31777f2000)
+	libgdk-3.so.0 => /lib/x86_64-linux-gnu/libgdk-3.so.0 (0x00007f31776e2000)
+	libgmodule-2.0.so.0 => /lib/x86_64-linux-gnu/libgmodule-2.0.so.0 (0x00007f3179f65000)
+	libpangocairo-1.0.so.0 => /lib/x86_64-linux-gnu/libpangocairo-1.0.so.0 (0x00007f3179f54000)
+	libpango-1.0.so.0 => /lib/x86_64-linux-gnu/libpango-1.0.so.0 (0x00007f3177671000)
+	libharfbuzz.so.0 => /lib/x86_64-linux-gnu/libharfbuzz.so.0 (0x00007f3177530000)
+	libcairo.so.2 => /lib/x86_64-linux-gnu/libcairo.so.2 (0x00007f31773e2000)
+	libpangoft2-1.0.so.0 => /lib/x86_64-linux-gnu/libpangoft2-1.0.so.0 (0x00007f31773c5000)
+	libfontconfig.so.1 => /lib/x86_64-linux-gnu/libfontconfig.so.1 (0x00007f3177377000)
+	libfribidi.so.0 => /lib/x86_64-linux-gnu/libfribidi.so.0 (0x00007f3177358000)
+	libcairo-gobject.so.2 => /lib/x86_64-linux-gnu/libcairo-gobject.so.2 (0x00007f317734d000)
+	libgdk_pixbuf-2.0.so.0 => /lib/x86_64-linux-gnu/libgdk_pixbuf-2.0.so.0 (0x00007f317731d000)
+	libatk-1.0.so.0 => /lib/x86_64-linux-gnu/libatk-1.0.so.0 (0x00007f31772f3000)
+	libepoxy.so.0 => /lib/x86_64-linux-gnu/libepoxy.so.0 (0x00007f31771c3000)
+	libm.so.6 => /lib/x86_64-linux-gnu/libm.so.6 (0x00007f31770d3000)
+	libXi.so.6 => /lib/x86_64-linux-gnu/libXi.so.6 (0x00007f31770bf000)
+	libX11.so.6 => /lib/x86_64-linux-gnu/libX11.so.6 (0x00007f3176f77000)
+	libatk-bridge-2.0.so.0 => /lib/x86_64-linux-gnu/libatk-bridge-2.0.so.0 (0x00007f3176f37000)
+	libcloudproviders.so.0 => /lib/x86_64-linux-gnu/libcloudproviders.so.0 (0x00007f3176f1f000)
+	libXfixes.so.3 => /lib/x86_64-linux-gnu/libXfixes.so.3 (0x00007f3176f17000)
+	libz.so.1 => /lib/x86_64-linux-gnu/libz.so.1 (0x00007f3176ef7000)
+	libmount.so.1 => /lib/x86_64-linux-gnu/libmount.so.1 (0x00007f3176e7b000)
+	libselinux.so.1 => /lib/x86_64-linux-gnu/libselinux.so.1 (0x00007f3176e45000)
+	libffi.so.8 => /lib/x86_64-linux-gnu/libffi.so.8 (0x00007f3176e38000)
+	libatomic.so.1 => /lib/x86_64-linux-gnu/libatomic.so.1 (0x00007f3176e2e000)
+	libpcre2-8.so.0 => /lib/x86_64-linux-gnu/libpcre2-8.so.0 (0x00007f3176d7f000)
+	libcap.so.2 => /lib/x86_64-linux-gnu/libcap.so.2 (0x00007f3176d73000)
+	/lib64/ld-linux-x86-64.so.2 (0x00007f3179f78000)
+	libxkbcommon.so.0 => /lib/x86_64-linux-gnu/libxkbcommon.so.0 (0x00007f3176d26000)
+	libwayland-client.so.0 => /lib/x86_64-linux-gnu/libwayland-client.so.0 (0x00007f3176d13000)
+	libwayland-cursor.so.0 => /lib/x86_64-linux-gnu/libwayland-cursor.so.0 (0x00007f3176d09000)
+	libwayland-egl.so.1 => /lib/x86_64-linux-gnu/libwayland-egl.so.1 (0x00007f3176d04000)
+	libXext.so.6 => /lib/x86_64-linux-gnu/libXext.so.6 (0x00007f3176cef000)
+	libXcursor.so.1 => /lib/x86_64-linux-gnu/libXcursor.so.1 (0x00007f3176ce2000)
+	libXdamage.so.1 => /lib/x86_64-linux-gnu/libXdamage.so.1 (0x00007f3176cdb000)
+	libXcomposite.so.1 => /lib/x86_64-linux-gnu/libXcomposite.so.1 (0x00007f3176cd6000)
+	libXrandr.so.2 => /lib/x86_64-linux-gnu/libXrandr.so.2 (0x00007f3176cc9000)
+	libXinerama.so.1 => /lib/x86_64-linux-gnu/libXinerama.so.1 (0x00007f3176cc4000)
+	libthai.so.0 => /lib/x86_64-linux-gnu/libthai.so.0 (0x00007f3176cb9000)
+	libfreetype.so.6 => /lib/x86_64-linux-gnu/libfreetype.so.6 (0x00007f3176be7000)
+	libgraphite2.so.3 => /lib/x86_64-linux-gnu/libgraphite2.so.3 (0x00007f3176bbd000)
+	libpng16.so.16 => /lib/x86_64-linux-gnu/libpng16.so.16 (0x00007f3176b84000)
+	libXrender.so.1 => /lib/x86_64-linux-gnu/libXrender.so.1 (0x00007f3176b77000)
+	libxcb.so.1 => /lib/x86_64-linux-gnu/libxcb.so.1 (0x00007f3176b4c000)
+	libxcb-render.so.0 => /lib/x86_64-linux-gnu/libxcb-render.so.0 (0x00007f3176b3b000)
+	libxcb-shm.so.0 => /lib/x86_64-linux-gnu/libxcb-shm.so.0 (0x00007f3176b36000)
+	libpixman-1.so.0 => /lib/x86_64-linux-gnu/libpixman-1.so.0 (0x00007f3176a89000)
+	libexpat.so.1 => /lib/x86_64-linux-gnu/libexpat.so.1 (0x00007f3176a5b000)
+	libjpeg.so.62 => /lib/x86_64-linux-gnu/libjpeg.so.62 (0x00007f31769c4000)
+	libatspi.so.0 => /lib/x86_64-linux-gnu/libatspi.so.0 (0x00007f3176986000)
+	libdbus-1.so.3 => /lib/x86_64-linux-gnu/libdbus-1.so.3 (0x00007f317692d000)
+	libblkid.so.1 => /lib/x86_64-linux-gnu/libblkid.so.1 (0x00007f31768cc000)
+	libdatrie.so.1 => /lib/x86_64-linux-gnu/libdatrie.so.1 (0x00007f31768c2000)
+	libbz2.so.1.0 => /lib/x86_64-linux-gnu/libbz2.so.1.0 (0x00007f31768af000)
+	libbrotlidec.so.1 => /lib/x86_64-linux-gnu/libbrotlidec.so.1 (0x00007f317689f000)
+	libXau.so.6 => /lib/x86_64-linux-gnu/libXau.so.6 (0x00007f317689a000)
+	libXdmcp.so.6 => /lib/x86_64-linux-gnu/libXdmcp.so.6 (0x00007f3176892000)
+	libsystemd.so.0 => /lib/x86_64-linux-gnu/libsystemd.so.0 (0x00007f317677c000)
+	libbrotlicommon.so.1 => /lib/x86_64-linux-gnu/libbrotlicommon.so.1 (0x00007f3176759000)
+
+ELF:
+pp4mnk-fastmount: ELF 64-bit LSB pie executable, x86-64, version 1 (SYSV), dynamically linked, interpreter /lib64/ld-linux-x86-64.so.2, BuildID[sha1]=6ee03d8c3b6c8a11ad6c219ed7629304d141f9a8, for GNU/Linux 3.2.0, not stripped
+
+Optional normal-header build: PENDING. GUI, real mount/unmount, udev hotplug, Puppy PUPMODE=13, D-Bus singleton, autostart, and time/RAM benchmarks: PENDING on target.
+No physical disk mounted or unmounted in this environment. Self-tests are synthetic policy/parser tests, not integration tests.
+
+ASan/UBSan synthetic tests:
+==27==LeakSanitizer has encountered a fatal error.
+==27==HINT: For debugging, try setting environment variable LSAN_OPTIONS=verbosity=1:log_threads=1
+==27==HINT: LeakSanitizer does not work under ptrace (strace, gdb, etc)
+
+Retry ASan/UBSan with ASAN_OPTIONS=detect_leaks=0 (LeakSanitizer unavailable under sandbox ptrace):
+PASS parse_mount_line(line,&m[0])
+PASS m[0].maj==8&&m[0].min==17&&!strcmp(m[0].path,"/mnt/sdb1")
+PASS parse_mount_line(escaped,&m[1])&&!strcmp(m[1].path,"/mnt/my disk")
+PASS safe_target(&d,m,1,1,1,0)
+PASS !safe_target(&d,m,1,1,1,1)
+PASS !safe_target(&d,m,1,1,0,0)
+PASS !safe_target(&d,m,1,0,1,0)
+PASS !safe_target(&d,m,2,1,1,0)
+PASS !safe_target(&d,m,2,1,1,0)
+PASS !safe_target(&d,m,1,1,1,0)
+PASS token("PUPSAVE='sda1,ext4,/save.4fs'","sda1")
+PASS !token("PDEV1='sda10'","sda1")
+PASS pup_valid("PUPMODE=13\nPDEV1='sda1'\n")
+PASS !pup_valid("PUPMODE=13")
+PASS name_ok("nvme0n1p2")
+PASS !name_ok("../bad")
+PASS prefixpath("/mnt/sda1/x","/mnt/sda1")
+PASS !prefixpath("/mnt/sda10","/mnt/sda1")
+PASS (0 failures)
+
+PET structure, MD5 trailer, executable permissions, extracted executable self-tests and dynamic linkage: PASS. Actual Puppy Package Manager install/uninstall: PENDING.
